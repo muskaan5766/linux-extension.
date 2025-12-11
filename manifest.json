@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Linux Terminal Extension",
+  "version": "1.0",
+  "description": "A fully functional virtual Linux terminal environment for your browser.",
+  "action": {
+    "default_popup": "terminal.html",
+    "default_title": "Open Terminal"
+  },
+  "permissions": []
+}

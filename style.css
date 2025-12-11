@@ -1,0 +1,46 @@
+body {
+    background-color: #0c0c0c; /* Deep black background */
+    color: #e0e0e0; /* Standard text color */
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    padding: 10px;
+    font-size: 14px;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar { width: 0px; background: transparent; }
+
+.container { width: 100%; }
+
+.input-area { display: flex; align-items: center; margin-top: 5px; }
+
+#prompt, .prompt-text {
+    color: #00ff00; /* Green for user prompt */
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+input {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    flex-grow: 1;
+    outline: none;
+}
+
+.line {
+    margin-bottom: 2px;
+    white-space: pre-wrap;
+    line-height: 1.4;
+    word-break: break-all;
+}
+
+/* Directory vs File Colors */
+.dir { color: #5e9eff; font-weight: bold; } /* Blue for Folders */
+.file { color: #e0e0e0; } /* White/Grey for Files */
+.cmd { color: #f1c40f; } /* Yellow for help text highlights */
